@@ -8,10 +8,10 @@ godebug default=go1.27
 
 require (
 	github.com/stretchr/testify v1.12.1
-	k8s.io/api v0.0.0-20261216214328-f186967b6506
-	k8s.io/apimachinery v0.0.0-20261216213841-4fdb61f4a63e
-	k8s.io/client-go v0.0.0-20261208214401-212e3fc11e88
-	k8s.io/code-generator v0.0.0-20261208224424-4a392fa69ee7
+	k8s.io/api v0.0.0-20261216214330-6083cde4d8b9
+	k8s.io/apimachinery v0.0.0-20261216213845-79e0e1c7dde8
+	k8s.io/client-go v0.0.0-20261216214936-1282b685441d
+	k8s.io/code-generator v0.0.0-20261216220216-b142de6dbea1
 )
 
 require (
@@ -33,7 +33,7 @@ require (
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
